@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "304271939104",
+    "project_id": "green-fix",
+    "storage_bucket": "green-fix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304271939104:android:db0e2b544074e0d7e24e45",
+        "android_client_info": {
+          "package_name": "com.greenfix.user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "304271939104-n94r18f9cdo2hcctm4el9r86bqm5lcn0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9eGGjIXNiS1Z5He4fj2J_sCrARhxt0tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "304271939104-n94r18f9cdo2hcctm4el9r86bqm5lcn0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
